@@ -15,7 +15,7 @@ scripts: [/assets/js/home.js, /assets/js/alur.js, /assets/js/alur-kerja.js, /ass
 <p class="rv" style="--d:.15s">{{ u.hero.isi }}</p>
 <div class="cta rv" style="--d:.3s">{{ tombol(u.hero.tombol) }}</div>
 <p class="harga rv" style="--d:.4s">{{ hero_harga() }}</p>
-<p class="oleh rv" style="--d:.5s"><img src="/assets/img/bobbi.jpg" alt="" width="40" height="40"><span>{{ u.hero.oleh }}</span></p>
+<p class="oleh rv" style="--d:.5s"><img src="/assets/img/bobbi.jpg" alt="{{ u.tentang.foto_alt }}" width="40" height="40"><span>{{ u.hero.oleh }}</span></p>
 </div>
 {{ panggung_hero() }}</div>
 

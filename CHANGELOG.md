@@ -2,6 +2,9 @@
 
 Paling baru di atas. Satu baris per PR.
 
+## 2026-11-30
+- PR: SEO nama usaha: schema Organization/ProfessionalService + Person + WebSite di beranda ID & EN (akun resmi dari site.yml), logo.png/favicon.ico/apple-touch-icon (tools/gen_logo.py), alt foto Bobbi di hero.
+
 ## 2026-11-28
 - PR: karakter dirapikan supaya tidak kekanakan (kepala -18%, tanpa pipi merah); salaman jadi satu gambar sehingga tangan selalu bertemu.
 - PR: adegan hero diperjelas: berkas terbang ke Bobbi, Bobbi mengerjakan di laptop, lalu dashboard muncul ("tara!") sebelum salaman.
